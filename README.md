@@ -1,16 +1,13 @@
-## Hi there 👋
+# Welcome! 👋 I'm kepungan233-hue
 
-<!--
-**kepungan233-hue/kepungan233-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Seorang pemula yang lagi belajar GitHub dan coding. Suka dengan hal-hal berbau desain dan warna (hue!).
 
-Here are some ideas to get you started:
+## 🎯 Interests
+- Web design
+- Color theory
+- Front-end basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+HTML, CSS, dan Git dasar
+
+Mari belajar bareng! 🎨
